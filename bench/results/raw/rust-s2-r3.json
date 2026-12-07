@@ -1,0 +1,28 @@
+{
+  "http_base": "http://127.0.0.1:8081",
+  "streams": 1,
+  "viewers": 200,
+  "slow_viewers": 0,
+  "slow_rate_kbps": 10,
+  "duration_seconds": 60,
+  "actual_seconds": 60.016092,
+  "total_bytes": 322846957,
+  "throughput_mb_s": 5.379339877711464,
+  "throughput_mbit_s": 43.034719021691714,
+  "disconnects": 0,
+  "stalls": 0,
+  "reads": 603739,
+  "p50_read_ms": 16.025,
+  "p95_read_ms": 33.204,
+  "p99_read_ms": 35.933,
+  "max_read_ms": 65.666,
+  "per_stream": [
+    {
+      "key": "rust-s2-r3",
+      "viewers": 200,
+      "bytes": 322846957,
+      "disconnects": 0,
+      "stalls": 0
+    }
+  ]
+}

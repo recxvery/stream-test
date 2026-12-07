@@ -1,0 +1,15 @@
+.git
+.gitignore
+.env
+bin
+*.exe
+*.log
+*.flv
+broadcast.log
+pub.txt
+view.txt
+ffmpeg
+winget
+.cursorrules
+Dockerfile
+.dockerignore

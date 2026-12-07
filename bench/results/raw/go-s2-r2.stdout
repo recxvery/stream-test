@@ -1,0 +1,28 @@
+{
+  "http_base": "http://127.0.0.1:8080",
+  "streams": 1,
+  "viewers": 200,
+  "slow_viewers": 0,
+  "slow_rate_kbps": 10,
+  "duration_seconds": 60,
+  "actual_seconds": 60.0099238,
+  "total_bytes": 322724319,
+  "throughput_mb_s": 5.377849171673169,
+  "throughput_mbit_s": 43.022793373385355,
+  "disconnects": 0,
+  "stalls": 0,
+  "reads": 810535,
+  "p50_read_ms": 15.213,
+  "p95_read_ms": 32.687,
+  "p99_read_ms": 35.525,
+  "max_read_ms": 389.946,
+  "per_stream": [
+    {
+      "key": "go-s2-r2",
+      "viewers": 200,
+      "bytes": 322724319,
+      "disconnects": 0,
+      "stalls": 0
+    }
+  ]
+}

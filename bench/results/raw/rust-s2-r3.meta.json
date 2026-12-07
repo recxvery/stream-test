@@ -1,0 +1,305 @@
+﻿{
+    "scenario":  "S2",
+    "version":  "Rust",
+    "run":  3,
+    "keys":  [
+                 "rust-s2-r3"
+             ],
+    "samples":  [
+                    {
+                        "cpu_pct":  35.449250384602792,
+                        "rss_mb":  15.265625,
+                        "timestamp_ms":  1021
+                    },
+                    {
+                        "cpu_pct":  6.17492586877996,
+                        "rss_mb":  15.25,
+                        "timestamp_ms":  1017
+                    },
+                    {
+                        "cpu_pct":  0,
+                        "rss_mb":  15.13671875,
+                        "timestamp_ms":  1022
+                    },
+                    {
+                        "cpu_pct":  51.915990789687918,
+                        "rss_mb":  15.02734375,
+                        "timestamp_ms":  1029
+                    },
+                    {
+                        "cpu_pct":  1.5466240586998521,
+                        "rss_mb":  15.02734375,
+                        "timestamp_ms":  1017
+                    },
+                    {
+                        "cpu_pct":  6.1703341981344666,
+                        "rss_mb":  15.02734375,
+                        "timestamp_ms":  1018
+                    },
+                    {
+                        "cpu_pct":  0,
+                        "rss_mb":  15.02734375,
+                        "timestamp_ms":  1015
+                    },
+                    {
+                        "cpu_pct":  48.738957458103506,
+                        "rss_mb":  15.03125,
+                        "timestamp_ms":  1032
+                    },
+                    {
+                        "cpu_pct":  15.330110003963753,
+                        "rss_mb":  15.03125,
+                        "timestamp_ms":  1027
+                    },
+                    {
+                        "cpu_pct":  35.370977206474777,
+                        "rss_mb":  15.03125,
+                        "timestamp_ms":  1022
+                    },
+                    {
+                        "cpu_pct":  41.251612296349045,
+                        "rss_mb":  15.03125,
+                        "timestamp_ms":  1029
+                    },
+                    {
+                        "cpu_pct":  56.913718556554883,
+                        "rss_mb":  15.03125,
+                        "timestamp_ms":  1021
+                    },
+                    {
+                        "cpu_pct":  34.994036285906553,
+                        "rss_mb":  15.03515625,
+                        "timestamp_ms":  1033
+                    },
+                    {
+                        "cpu_pct":  0,
+                        "rss_mb":  15.03515625,
+                        "timestamp_ms":  1021
+                    },
+                    {
+                        "cpu_pct":  0,
+                        "rss_mb":  15.03515625,
+                        "timestamp_ms":  1022
+                    },
+                    {
+                        "cpu_pct":  0,
+                        "rss_mb":  15.03515625,
+                        "timestamp_ms":  1019
+                    },
+                    {
+                        "cpu_pct":  4.61785080347156,
+                        "rss_mb":  15.03515625,
+                        "timestamp_ms":  1023
+                    },
+                    {
+                        "cpu_pct":  89.002012697653214,
+                        "rss_mb":  15.03515625,
+                        "timestamp_ms":  1027
+                    },
+                    {
+                        "cpu_pct":  36.707736914181233,
+                        "rss_mb":  15.04296875,
+                        "timestamp_ms":  1027
+                    },
+                    {
+                        "cpu_pct":  0,
+                        "rss_mb":  15.04296875,
+                        "timestamp_ms":  1016
+                    },
+                    {
+                        "cpu_pct":  53.379442109061657,
+                        "rss_mb":  15.04296875,
+                        "timestamp_ms":  1031
+                    },
+                    {
+                        "cpu_pct":  35.173782218817486,
+                        "rss_mb":  15.04296875,
+                        "timestamp_ms":  1027
+                    },
+                    {
+                        "cpu_pct":  55.750000545111114,
+                        "rss_mb":  15.04296875,
+                        "timestamp_ms":  1014
+                    },
+                    {
+                        "cpu_pct":  12.421509722216289,
+                        "rss_mb":  15.04296875,
+                        "timestamp_ms":  1012
+                    },
+                    {
+                        "cpu_pct":  38.642827302645081,
+                        "rss_mb":  15.04296875,
+                        "timestamp_ms":  1018
+                    },
+                    {
+                        "cpu_pct":  61.476260425636056,
+                        "rss_mb":  15.04296875,
+                        "timestamp_ms":  1022
+                    },
+                    {
+                        "cpu_pct":  18.363301915600893,
+                        "rss_mb":  15.04296875,
+                        "timestamp_ms":  1024
+                    },
+                    {
+                        "cpu_pct":  75.824417537250653,
+                        "rss_mb":  15.04296875,
+                        "timestamp_ms":  1017
+                    },
+                    {
+                        "cpu_pct":  6.1347230329599531,
+                        "rss_mb":  15.04296875,
+                        "timestamp_ms":  1022
+                    },
+                    {
+                        "cpu_pct":  15.359987983328441,
+                        "rss_mb":  15.04296875,
+                        "timestamp_ms":  1022
+                    },
+                    {
+                        "cpu_pct":  58.022376555500507,
+                        "rss_mb":  15.04296875,
+                        "timestamp_ms":  1029
+                    },
+                    {
+                        "cpu_pct":  6.1217373588572244,
+                        "rss_mb":  15.04296875,
+                        "timestamp_ms":  1026
+                    },
+                    {
+                        "cpu_pct":  87.704017392992981,
+                        "rss_mb":  15.04296875,
+                        "timestamp_ms":  1021
+                    },
+                    {
+                        "cpu_pct":  82.1243391005073,
+                        "rss_mb":  15.04296875,
+                        "timestamp_ms":  1014
+                    },
+                    {
+                        "cpu_pct":  27.726257598966225,
+                        "rss_mb":  15.04296875,
+                        "timestamp_ms":  1021
+                    },
+                    {
+                        "cpu_pct":  32.230466127437666,
+                        "rss_mb":  15.04296875,
+                        "timestamp_ms":  1023
+                    },
+                    {
+                        "cpu_pct":  56.8524721003715,
+                        "rss_mb":  15.05078125,
+                        "timestamp_ms":  1022
+                    },
+                    {
+                        "cpu_pct":  32.184506258531655,
+                        "rss_mb":  15.05078125,
+                        "timestamp_ms":  1025
+                    },
+                    {
+                        "cpu_pct":  49.529700633574024,
+                        "rss_mb":  15.05078125,
+                        "timestamp_ms":  1017
+                    },
+                    {
+                        "cpu_pct":  6.1789922567834958,
+                        "rss_mb":  15.05078125,
+                        "timestamp_ms":  1019
+                    },
+                    {
+                        "cpu_pct":  0,
+                        "rss_mb":  15.05078125,
+                        "timestamp_ms":  1023
+                    },
+                    {
+                        "cpu_pct":  109.63431255777729,
+                        "rss_mb":  15.05078125,
+                        "timestamp_ms":  1031
+                    },
+                    {
+                        "cpu_pct":  23.019731015609416,
+                        "rss_mb":  15.05078125,
+                        "timestamp_ms":  1024
+                    },
+                    {
+                        "cpu_pct":  7.6592018410711447,
+                        "rss_mb":  15.05078125,
+                        "timestamp_ms":  1027
+                    },
+                    {
+                        "cpu_pct":  10.703526267554397,
+                        "rss_mb":  15.05078125,
+                        "timestamp_ms":  1027
+                    },
+                    {
+                        "cpu_pct":  0,
+                        "rss_mb":  15.05078125,
+                        "timestamp_ms":  1013
+                    },
+                    {
+                        "cpu_pct":  9.2256078863743625,
+                        "rss_mb":  15.05078125,
+                        "timestamp_ms":  1028
+                    },
+                    {
+                        "cpu_pct":  28.946862676863503,
+                        "rss_mb":  15.05078125,
+                        "timestamp_ms":  1031
+                    },
+                    {
+                        "cpu_pct":  17.002637127566818,
+                        "rss_mb":  15.05078125,
+                        "timestamp_ms":  1017
+                    },
+                    {
+                        "cpu_pct":  0,
+                        "rss_mb":  15.0546875,
+                        "timestamp_ms":  1020
+                    },
+                    {
+                        "cpu_pct":  0,
+                        "rss_mb":  15.0546875,
+                        "timestamp_ms":  1014
+                    },
+                    {
+                        "cpu_pct":  125.46765668103563,
+                        "rss_mb":  15.0546875,
+                        "timestamp_ms":  1016
+                    },
+                    {
+                        "cpu_pct":  117.7028857788206,
+                        "rss_mb":  15.0546875,
+                        "timestamp_ms":  1029
+                    },
+                    {
+                        "cpu_pct":  22.82061762839281,
+                        "rss_mb":  15.0546875,
+                        "timestamp_ms":  1033
+                    },
+                    {
+                        "cpu_pct":  0,
+                        "rss_mb":  15.0546875,
+                        "timestamp_ms":  1023
+                    },
+                    {
+                        "cpu_pct":  15.296252931985766,
+                        "rss_mb":  15.0546875,
+                        "timestamp_ms":  1028
+                    },
+                    {
+                        "cpu_pct":  6.1440501558966707,
+                        "rss_mb":  15.0546875,
+                        "timestamp_ms":  1022
+                    },
+                    {
+                        "cpu_pct":  67.319817407112865,
+                        "rss_mb":  15.0546875,
+                        "timestamp_ms":  1030
+                    },
+                    {
+                        "cpu_pct":  33.712951795235526,
+                        "rss_mb":  15.0546875,
+                        "timestamp_ms":  1030
+                    }
+                ]
+}

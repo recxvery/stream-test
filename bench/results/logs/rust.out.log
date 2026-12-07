@@ -1,0 +1,22 @@
+{"timestamp":"2026-12-07T15:08:42.778351Z","level":"INFO","fields":{"message":"rtmp starting","addr":"127.0.0.1:1936"},"target":"streamtest"}
+{"timestamp":"2026-12-07T15:08:42.779192Z","level":"INFO","fields":{"message":"http starting","addr":"127.0.0.1:8081"},"target":"streamtest"}
+{"timestamp":"2026-12-07T15:08:43.330424Z","level":"INFO","fields":{"message":"new_connection","session_id":"sess-1","remote":"127.0.0.1:53133"},"target":"streamtest::rtmp::server"}
+{"timestamp":"2026-12-07T15:08:43.331921Z","level":"INFO","fields":{"message":"stream live","key":"rust-s4-r1","session_id":"sess-1"},"target":"streamtest::domain::service"}
+{"timestamp":"2026-12-07T15:08:43.332492Z","level":"INFO","fields":{"message":"publish","key":"rust-s4-r1","session_id":"sess-1"},"target":"streamtest::rtmp::session"}
+{"timestamp":"2026-12-07T15:09:46.352584Z","level":"INFO","fields":{"message":"rtmp read ended","key":"Some(\"rust-s4-r1\")","session_id":"sess-1","reason":"Удаленный хост принудительно разорвал существующее подключение. (os error 10054)"},"target":"streamtest::rtmp::server"}
+{"timestamp":"2026-12-07T15:09:46.353367Z","level":"INFO","fields":{"message":"connection closed","key":"rust-s4-r1","session_id":"sess-1","reason":"connection lost"},"target":"streamtest::rtmp::session"}
+{"timestamp":"2026-12-07T15:09:46.353542Z","level":"INFO","fields":{"message":"stream interrupted","key":"rust-s4-r1","session_id":"sess-1","reason":"connection lost"},"target":"streamtest::domain::service"}
+{"timestamp":"2026-12-07T15:09:53.633762Z","level":"INFO","fields":{"message":"new_connection","session_id":"sess-2","remote":"127.0.0.1:59568"},"target":"streamtest::rtmp::server"}
+{"timestamp":"2026-12-07T15:09:53.634697Z","level":"INFO","fields":{"message":"stream live","key":"rust-s4-r2","session_id":"sess-2"},"target":"streamtest::domain::service"}
+{"timestamp":"2026-12-07T15:09:53.634919Z","level":"INFO","fields":{"message":"publish","key":"rust-s4-r2","session_id":"sess-2"},"target":"streamtest::rtmp::session"}
+{"timestamp":"2026-12-07T15:10:16.359263Z","level":"INFO","fields":{"message":"stream offline after grace","key":"rust-s4-r1","session_id":"sess-1"},"target":"streamtest::domain::service"}
+{"timestamp":"2026-12-07T15:10:57.112711Z","level":"INFO","fields":{"message":"rtmp read ended","key":"Some(\"rust-s4-r2\")","session_id":"sess-2","reason":"Удаленный хост принудительно разорвал существующее подключение. (os error 10054)"},"target":"streamtest::rtmp::server"}
+{"timestamp":"2026-12-07T15:10:57.113097Z","level":"INFO","fields":{"message":"connection closed","key":"rust-s4-r2","session_id":"sess-2","reason":"connection lost"},"target":"streamtest::rtmp::session"}
+{"timestamp":"2026-12-07T15:10:57.113498Z","level":"INFO","fields":{"message":"stream interrupted","key":"rust-s4-r2","session_id":"sess-2","reason":"connection lost"},"target":"streamtest::domain::service"}
+{"timestamp":"2026-12-07T15:11:04.359521Z","level":"INFO","fields":{"message":"new_connection","session_id":"sess-3","remote":"127.0.0.1:62880"},"target":"streamtest::rtmp::server"}
+{"timestamp":"2026-12-07T15:11:04.360288Z","level":"INFO","fields":{"message":"stream live","key":"rust-s4-r3","session_id":"sess-3"},"target":"streamtest::domain::service"}
+{"timestamp":"2026-12-07T15:11:04.360467Z","level":"INFO","fields":{"message":"publish","key":"rust-s4-r3","session_id":"sess-3"},"target":"streamtest::rtmp::session"}
+{"timestamp":"2026-12-07T15:11:27.117885Z","level":"INFO","fields":{"message":"stream offline after grace","key":"rust-s4-r2","session_id":"sess-2"},"target":"streamtest::domain::service"}
+{"timestamp":"2026-12-07T15:12:07.783823Z","level":"INFO","fields":{"message":"rtmp read ended","key":"Some(\"rust-s4-r3\")","session_id":"sess-3","reason":"Удаленный хост принудительно разорвал существующее подключение. (os error 10054)"},"target":"streamtest::rtmp::server"}
+{"timestamp":"2026-12-07T15:12:07.784092Z","level":"INFO","fields":{"message":"connection closed","key":"rust-s4-r3","session_id":"sess-3","reason":"connection lost"},"target":"streamtest::rtmp::session"}
+{"timestamp":"2026-12-07T15:12:07.784392Z","level":"INFO","fields":{"message":"stream interrupted","key":"rust-s4-r3","session_id":"sess-3","reason":"connection lost"},"target":"streamtest::domain::service"}

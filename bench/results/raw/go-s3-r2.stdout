@@ -1,0 +1,91 @@
+{
+  "http_base": "http://127.0.0.1:8080",
+  "streams": 10,
+  "viewers": 100,
+  "slow_viewers": 0,
+  "slow_rate_kbps": 10,
+  "duration_seconds": 60,
+  "actual_seconds": 60.0023693,
+  "total_bytes": 161769963,
+  "throughput_mb_s": 2.696059587100338,
+  "throughput_mbit_s": 21.568476696802705,
+  "disconnects": 0,
+  "stalls": 0,
+  "reads": 404616,
+  "p50_read_ms": 15.051,
+  "p95_read_ms": 31.645,
+  "p99_read_ms": 41.465,
+  "max_read_ms": 304.841,
+  "per_stream": [
+    {
+      "key": "go-s3-r2-k1",
+      "viewers": 10,
+      "bytes": 16139970,
+      "disconnects": 0,
+      "stalls": 0
+    },
+    {
+      "key": "go-s3-r2-k10",
+      "viewers": 10,
+      "bytes": 16191350,
+      "disconnects": 0,
+      "stalls": 0
+    },
+    {
+      "key": "go-s3-r2-k2",
+      "viewers": 10,
+      "bytes": 16089670,
+      "disconnects": 0,
+      "stalls": 0
+    },
+    {
+      "key": "go-s3-r2-k3",
+      "viewers": 10,
+      "bytes": 16199600,
+      "disconnects": 0,
+      "stalls": 0
+    },
+    {
+      "key": "go-s3-r2-k4",
+      "viewers": 10,
+      "bytes": 16194900,
+      "disconnects": 0,
+      "stalls": 0
+    },
+    {
+      "key": "go-s3-r2-k5",
+      "viewers": 10,
+      "bytes": 16191350,
+      "disconnects": 0,
+      "stalls": 0
+    },
+    {
+      "key": "go-s3-r2-k6",
+      "viewers": 10,
+      "bytes": 16187720,
+      "disconnects": 0,
+      "stalls": 0
+    },
+    {
+      "key": "go-s3-r2-k7",
+      "viewers": 10,
+      "bytes": 16197059,
+      "disconnects": 0,
+      "stalls": 0
+    },
+    {
+      "key": "go-s3-r2-k8",
+      "viewers": 10,
+      "bytes": 16187720,
+      "disconnects": 0,
+      "stalls": 0
+    },
+    {
+      "key": "go-s3-r2-k9",
+      "viewers": 10,
+      "bytes": 16190624,
+      "disconnects": 0,
+      "stalls": 0
+    }
+  ]
+}

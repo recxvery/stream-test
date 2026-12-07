@@ -1,0 +1,28 @@
+{
+  "http_base": "http://127.0.0.1:8080",
+  "streams": 1,
+  "viewers": 50,
+  "slow_viewers": 5,
+  "slow_rate_kbps": 10,
+  "duration_seconds": 60,
+  "actual_seconds": 60.0042012,
+  "total_bytes": 75756182,
+  "throughput_mb_s": 1.2625146320587968,
+  "throughput_mbit_s": 10.100117056470374,
+  "disconnects": 0,
+  "stalls": 0,
+  "reads": 184111,
+  "p50_read_ms": 15.115,
+  "p95_read_ms": 32.45,
+  "p99_read_ms": 35.156,
+  "max_read_ms": 320.471,
+  "per_stream": [
+    {
+      "key": "go-s4-r3",
+      "viewers": 50,
+      "bytes": 75756182,
+      "disconnects": 0,
+      "stalls": 0
+    }
+  ]
+}

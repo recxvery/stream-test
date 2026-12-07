@@ -1,0 +1,91 @@
+{
+  "http_base": "http://127.0.0.1:8081",
+  "streams": 10,
+  "viewers": 100,
+  "slow_viewers": 0,
+  "slow_rate_kbps": 10,
+  "duration_seconds": 60,
+  "actual_seconds": 60.0101461,
+  "total_bytes": 161637006,
+  "throughput_mb_s": 2.6934946255696586,
+  "throughput_mbit_s": 21.54795700455727,
+  "disconnects": 0,
+  "stalls": 0,
+  "reads": 385413,
+  "p50_read_ms": 15.322,
+  "p95_read_ms": 32.621,
+  "p99_read_ms": 41.517,
+  "max_read_ms": 81.945,
+  "per_stream": [
+    {
+      "key": "rust-s3-r1-k1",
+      "viewers": 10,
+      "bytes": 16157888,
+      "disconnects": 0,
+      "stalls": 0
+    },
+    {
+      "key": "rust-s3-r1-k10",
+      "viewers": 10,
+      "bytes": 16194142,
+      "disconnects": 0,
+      "stalls": 0
+    },
+    {
+      "key": "rust-s3-r1-k2",
+      "viewers": 10,
+      "bytes": 16154408,
+      "disconnects": 0,
+      "stalls": 0
+    },
+    {
+      "key": "rust-s3-r1-k3",
+      "viewers": 10,
+      "bytes": 16099062,
+      "disconnects": 0,
+      "stalls": 0
+    },
+    {
+      "key": "rust-s3-r1-k4",
+      "viewers": 10,
+      "bytes": 16145640,
+      "disconnects": 0,
+      "stalls": 0
+    },
+    {
+      "key": "rust-s3-r1-k5",
+      "viewers": 10,
+      "bytes": 16096880,
+      "disconnects": 0,
+      "stalls": 0
+    },
+    {
+      "key": "rust-s3-r1-k6",
+      "viewers": 10,
+      "bytes": 16199600,
+      "disconnects": 0,
+      "stalls": 0
+    },
+    {
+      "key": "rust-s3-r1-k7",
+      "viewers": 10,
+      "bytes": 16199600,
+      "disconnects": 0,
+      "stalls": 0
+    },
+    {
+      "key": "rust-s3-r1-k8",
+      "viewers": 10,
+      "bytes": 16194886,
+      "disconnects": 0,
+      "stalls": 0
+    },
+    {
+      "key": "rust-s3-r1-k9",
+      "viewers": 10,
+      "bytes": 16194900,
+      "disconnects": 0,
+      "stalls": 0
+    }
+  ]
+}
